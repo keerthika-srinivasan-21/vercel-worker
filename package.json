@@ -1,0 +1,33 @@
+{
+  "name": "headless-ops-worker-vercel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": "true",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.5.0",
+    "mcp-handler": "^2.5.0",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
